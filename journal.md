@@ -1,5 +1,11 @@
 # Dev Journal
 
+## Entry 30: Nearly done
+`timestamp: 2026-11-29`
+
+You know the experiment for the lib?
+It is in its final stages!
+
 ## Entry 29: No dev work done today
 `timestamp: 2026-11-28`
 
