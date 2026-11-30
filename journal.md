@@ -1,5 +1,10 @@
 # Dev Journal
 
+## Entry 31: Forever
+`timestamp: 2026-11-29`
+
+I have been doing this experiment forever!
+
 ## Entry 30: Nearly done
 `timestamp: 2026-11-29`
 
