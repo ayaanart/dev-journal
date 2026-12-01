@@ -1,5 +1,12 @@
 # Dev Journal
 
+## Entry 32: Player and Bullets!!!
+`timestamp: 2026-12-01`
+
+The bullets!
+The player!
+Loading and looking good.
+
 ## Entry 31: Forever
 `timestamp: 2026-11-29`
 
