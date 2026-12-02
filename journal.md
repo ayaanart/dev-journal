@@ -1,5 +1,10 @@
 # Dev Journal
 
+## Entry 33: no
+`timestamp: 2026-12-02`
+
+Just nope.
+
 ## Entry 32: Player and Bullets!!!
 `timestamp: 2026-12-01`
 
