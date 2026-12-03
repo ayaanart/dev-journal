@@ -1,5 +1,12 @@
 # Dev Journal
 
+## Entry 34: working on audio
+`timestamp: 2026-12-03`
+
+Got it working!
+Then broke it temporarily to improve it.
+Still improving!
+
 ## Entry 33: no
 `timestamp: 2026-12-02`
 
