@@ -1,5 +1,11 @@
 # Dev Journal
 
+## Entry 35: A common pattern of mistakes
+`timestamp: 2026-12-04`
+
+I have plenty to say, but I wait till night.
+Now I have to be quick :(
+
 ## Entry 34: working on audio
 `timestamp: 2026-12-03`
 
